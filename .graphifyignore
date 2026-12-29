@@ -1,0 +1,4 @@
+# Keep Graphify's free-plan index focused on source code and English documentation.
+# Localized copies of documentation duplicate material in /content/.
+# This affects only Graphify indexing; no GitHub files are deleted.
+/translations/
